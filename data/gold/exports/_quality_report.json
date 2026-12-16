@@ -1,19 +1,19 @@
 {
   "gp_objects": {
-    "rows": 20238,
-    "valid": 20238,
+    "rows": 20236,
+    "valid": 20236,
     "rejected": 0,
     "reject_reasons": {},
-    "stale": 113,
-    "six_digit_ids": 1569,
+    "stale": 121,
+    "six_digit_ids": 1568,
     "regime_counts": {
-      "LEO-Constellation": 13467,
-      "LEO-SSO": 2918,
+      "LEO-Constellation": 13456,
+      "LEO-SSO": 2917,
       "Legacy-Debris": 1844,
-      "VLEO": 1126,
+      "VLEO": 1137,
       "GEO": 565,
       "MEO": 244,
-      "Upper-LEO": 59,
+      "Upper-LEO": 58,
       "HEO/Deep-Space": 15
     }
   },
@@ -28,11 +28,11 @@
     }
   },
   "conjunctions": {
-    "rows": 184790,
-    "tca_min": "2026-12-15 08:00:01.713000",
-    "tca_max": "2026-12-22 07:59:59.968000",
-    "prob_ge_1e_4": 11823,
-    "prob_ge_1e_2": 169
+    "rows": 183979,
+    "tca_min": "2026-12-15 22:00:01.018000",
+    "tca_max": "2026-12-22 21:59:59.673000",
+    "prob_ge_1e_4": 11371,
+    "prob_ge_1e_2": 313
   },
   "catalog_growth": {
     "rows": 25551,
