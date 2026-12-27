@@ -1,42 +1,42 @@
 {
   "gp_objects": {
-    "rows": 20279,
-    "valid": 20279,
+    "rows": 20281,
+    "valid": 20281,
     "rejected": 0,
     "reject_reasons": {},
-    "stale": 89,
-    "six_digit_ids": 1637,
+    "stale": 75,
+    "six_digit_ids": 1644,
     "regime_counts": {
-      "LEO-Constellation": 13318,
-      "LEO-SSO": 2920,
-      "Legacy-Debris": 1852,
-      "VLEO": 1305,
+      "LEO-Constellation": 13301,
+      "LEO-SSO": 2916,
+      "Legacy-Debris": 1853,
+      "VLEO": 1326,
       "GEO": 566,
-      "MEO": 241,
+      "MEO": 242,
       "Upper-LEO": 60,
       "HEO/Deep-Space": 17
     }
   },
   "satcat": {
     "rows": 71718,
-    "on_orbit": 36088,
+    "on_orbit": 36115,
     "object_types": {
-      "DEB": 35928,
-      "PAY": 28688,
-      "R/B": 6947,
+      "DEB": 35921,
+      "PAY": 28694,
+      "R/B": 6948,
       "UNK": 155
     }
   },
   "conjunctions": {
-    "rows": 193059,
-    "tca_min": "2026-12-26 06:00:05.467000",
-    "tca_max": "2027-01-02 05:59:58.004000",
-    "prob_ge_1e_4": 13085,
-    "prob_ge_1e_2": 238
+    "rows": 185660,
+    "tca_min": "2026-12-27 02:00:03.409000",
+    "tca_max": "2027-01-03 01:59:59.601000",
+    "prob_ge_1e_4": 11913,
+    "prob_ge_1e_2": 518
   },
   "catalog_growth": {
-    "rows": 25561,
-    "last_date": "2026-12-25",
-    "last_cataloged": 71759
+    "rows": 25563,
+    "last_date": "2026-12-27",
+    "last_cataloged": 71768
   }
 }
